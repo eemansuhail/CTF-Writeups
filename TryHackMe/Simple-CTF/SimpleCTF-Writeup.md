@@ -1,8 +1,6 @@
-\# THM - Simple CTF
+#THM - Simple CTF
 
-
-
-\*\*Date\*\*: December 8th, 2026
+**Date**: December 8th, 2026
 
 
 
